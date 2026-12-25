@@ -1,5 +1,7 @@
 # PromptBox · macOS 原生版
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 基于 [promptbox-web](https://github.com/zrtnb6/promptbox-web) 的逻辑重做的 macOS 原生应用。
 > 保留 web 版的数据模型、模板语法与 WebDAV 协议，同时把浏览器做不到的能力全部补上。
 
@@ -120,4 +122,4 @@ Sources/PromptBox/
 
 ## License
 
-MIT — 与 web 版一致，随意使用、修改、再分发。
+[MITNC-1.0](LICENSE) © 2026 zrtnb6 — 与 web 版一致，随意使用、修改、再分发。
